@@ -1,2 +1,4 @@
 .vscode/
-images/*.png
+images/*_rgb_*.png
+images/rose*.png
+images/2025*.png

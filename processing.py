@@ -323,6 +323,10 @@ if __name__ == "__main__":
         selected = filter_components(boxes, img.shape)
         # show selected regions in gray
         local_ts = time.time_ns()
+
+
+
+        
         image_file = f"{fil[:extention_ind]}_fore_lthres_{l_threshold}_abthres_{a_b_threshold}_selected.png"
         grey_image = show_components(connected_components, selected)
         total_write_time += time.time_ns() - local_ts
