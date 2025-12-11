@@ -1,0 +1,178 @@
+images/00060_rgb_input_test_output.ppm
+images/00004_rgb_input_test_output2.ppm
+images/00000_rgb_input_test_output.ppm
+images/00044_rgb_input_test_output.ppm
+images/00056_rgb_input_test_output.ppm
+images/00000_rgb_input_test_output2.ppm
+images/00012_rgb_input_test_output.ppm
+images/00024_rgb_input_test_output.ppm
+images/00008_rgb_input_test_output2.ppm
+images/00048_rgb_input_test_output.ppm
+images/00012_rgb_input_test_output1.ppm
+images/00000_rgb_input_test_output3.ppm
+images/00016_rgb_input_test_output1.ppm
+images/00036_rgb_input_test_output.ppm
+images/00004_rgb_input_test_output1.ppm
+images/00040_rgb_input_test_output.ppm
+images/00000_rgb_input_test_output1.ppm
+images/00004_rgb_input_test_output.ppm
+images/00008_rgb_input_test_output.ppm
+images/00032_rgb_input_test_output.ppm
+images/00020_rgb_input_test_output.ppm
+images/00052_rgb_input_test_output.ppm
+images/00016_rgb_input_test_output.ppm
+images/00008_rgb_input_test_output1.ppm
+images/00028_rgb_input_test_output.ppm
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 6, 9: 3, 10: 10, 11: 10, 12: 12, 13: 3, 14: 14, 15: 15, 16: 15, 17: 15, 18: 15, 19: 19, 20: 20, 21: 21, 22: 20, 23: 23, 24: 24, 25: 20, 26: 26, 27: 24, 28: 20, 29: 20, 30: 30, 31: 31, 32: 32, 33: 33, 34: 34, 35: 35, 36: 35, 37: 37, 38: 38, 39: 39, 40: 38, 41: 39, 42: 42, 43: 43, 44: 44}
+images/00060_rgb_input_test_output.ppm Area = 342
+images/00060_rgb_input_test_output.ppm Area = 48
+images/00060_rgb_input_test_output.ppm Turn -17.751706702255113 degree and move 129.27876855849146
+images/00060_rgb_input_test_output.ppm took 1851.612654 ms total time to work and actual time of 1842.311431ms for processing
+{1: 1, 2: 2, 3: 3, 4: 2, 5: 5, 6: 6, 7: 2, 8: 8, 9: 9, 10: 8, 11: 5, 12: 12, 13: 13, 14: 14, 15: 13, 16: 16, 17: 17, 18: 14, 19: 19, 20: 20, 21: 21, 22: 22, 23: 23, 24: 21, 25: 25, 26: 26, 27: 27, 28: 28, 29: 29, 30: 30, 31: 31, 32: 32, 33: 30, 34: 32, 35: 30, 36: 36}
+images/00004_rgb_input_test_output2.ppm Area = 46
+images/00004_rgb_input_test_output2.ppm Area = 279
+images/00004_rgb_input_test_output2.ppm Area = 114
+images/00004_rgb_input_test_output2.ppm Area = 34
+images/00004_rgb_input_test_output2.ppm Area = 62
+images/00004_rgb_input_test_output2.ppm Area = 200
+images/00004_rgb_input_test_output2.ppm Turn 7.187660839598526 degree and move 96.42613753542138
+images/00004_rgb_input_test_output2.ppm took 1377.516052 ms total time to work and actual time of 1367.926042ms for processing
+{1: 1, 2: 2, 3: 3, 4: 3, 5: 5, 6: 3, 7: 3, 8: 8, 9: 3, 10: 3, 11: 3, 12: 3, 13: 13, 14: 14, 15: 14, 16: 14, 17: 14, 18: 18, 19: 14, 20: 20, 21: 14, 22: 20, 23: 23, 24: 14, 25: 25, 26: 14, 27: 20, 28: 14, 29: 20, 30: 14, 31: 31, 32: 31, 33: 31, 34: 31, 35: 35, 36: 35, 37: 35, 38: 35, 39: 35, 40: 35, 41: 35, 42: 35, 43: 35, 44: 35, 45: 35, 46: 35, 47: 35, 48: 48}
+images/00000_rgb_input_test_output.ppm Area = 365
+images/00000_rgb_input_test_output.ppm Turn -26.182317269285633 degree and move 62.177166226839255
+images/00000_rgb_input_test_output.ppm took 724.757812 ms total time to work and actual time of 717.898867ms for processing
+{1: 1, 2: 1, 3: 3, 4: 1, 5: 1, 6: 3, 7: 7, 8: 8, 9: 1, 10: 1, 11: 3, 12: 3, 13: 3, 14: 1, 15: 1, 16: 3, 17: 3, 18: 18, 19: 1, 20: 20, 21: 21, 22: 22, 23: 23, 24: 24, 25: 23, 26: 26, 27: 24, 28: 28, 29: 29, 30: 30, 31: 31, 32: 31, 33: 31, 34: 31, 35: 35, 36: 31, 37: 37, 38: 38, 39: 38, 40: 37, 41: 41, 42: 42, 43: 43, 44: 44, 45: 45, 46: 46, 47: 47, 48: 48, 49: 49, 50: 50, 51: 51, 52: 52, 53: 52, 54: 52, 55: 52, 56: 52, 57: 52, 58: 52, 59: 52, 60: 52, 61: 52}
+images/00044_rgb_input_test_output.ppm Area = 231
+images/00044_rgb_input_test_output.ppm Area = 211
+images/00044_rgb_input_test_output.ppm Turn -16.554787356773776 degree and move 144.75841944425892
+images/00044_rgb_input_test_output.ppm took 686.756862 ms total time to work and actual time of 681.933632ms for processing
+{1: 1, 2: 2, 3: 2, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 7, 10: 10, 11: 8, 12: 8, 13: 13, 14: 13, 15: 13, 16: 2, 17: 1, 18: 2, 19: 2, 20: 2, 21: 21, 22: 2, 23: 1, 24: 2, 25: 25, 26: 2, 27: 27, 28: 2, 29: 29, 30: 27, 31: 31, 32: 32, 33: 33, 34: 34, 35: 35, 36: 35, 37: 37, 38: 38, 39: 39, 40: 40, 41: 41}
+images/00056_rgb_input_test_output.ppm Area = 172
+images/00056_rgb_input_test_output.ppm Area = 161
+images/00056_rgb_input_test_output.ppm Area = 27
+images/00056_rgb_input_test_output.ppm Turn -3.711109860271254 degree and move 131.60927019021113
+images/00056_rgb_input_test_output.ppm took 762.690489 ms total time to work and actual time of 758.837129ms for processing
+{1: 1, 2: 2, 3: 3, 4: 3, 5: 2, 6: 6, 7: 7, 8: 8, 9: 9, 10: 10, 11: 9, 12: 9, 13: 1, 14: 14, 15: 15, 16: 10, 17: 15, 18: 18, 19: 2, 20: 20, 21: 15, 22: 22, 23: 23, 24: 24, 25: 25, 26: 25, 27: 25, 28: 25, 29: 29, 30: 30, 31: 31, 32: 32, 33: 31, 34: 34, 35: 35, 36: 36, 37: 36, 38: 38, 39: 31}
+images/00000_rgb_input_test_output2.ppm Area = 248
+images/00000_rgb_input_test_output2.ppm Area = 90
+images/00000_rgb_input_test_output2.ppm Area = 64
+images/00000_rgb_input_test_output2.ppm Area = 75
+images/00000_rgb_input_test_output2.ppm Area = 149
+images/00000_rgb_input_test_output2.ppm Turn 5.160330135970249 degree and move 106.17909398747005
+images/00000_rgb_input_test_output2.ppm took 722.170944 ms total time to work and actual time of 717.114782ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 1, 6: 6, 7: 7, 8: 8, 9: 9, 10: 9, 11: 9, 12: 12, 13: 13, 14: 14, 15: 1, 16: 14, 17: 14, 18: 14, 19: 14, 20: 14, 21: 21, 22: 22, 23: 22, 24: 22, 25: 1, 26: 26, 27: 22, 28: 26, 29: 26, 30: 26, 31: 26, 32: 32, 33: 33, 34: 34, 35: 22, 36: 1, 37: 33, 38: 33, 39: 33, 40: 40, 41: 33, 42: 33, 43: 43, 44: 44, 45: 45, 46: 46, 47: 46, 48: 48, 49: 48, 50: 50, 51: 50, 52: 50, 53: 50, 54: 50}
+images/00012_rgb_input_test_output.ppm Area = 57
+images/00012_rgb_input_test_output.ppm Area = 43
+images/00012_rgb_input_test_output.ppm Area = 118
+images/00012_rgb_input_test_output.ppm Area = 310
+images/00012_rgb_input_test_output.ppm Turn -24.249704099238688 degree and move 72.91776189653656
+images/00012_rgb_input_test_output.ppm took 652.21666 ms total time to work and actual time of 648.573184ms for processing
+{1: 1, 2: 2, 3: 1, 4: 4, 5: 1, 6: 6, 7: 7, 8: 8, 9: 9, 10: 9, 11: 11, 12: 11, 13: 9, 14: 14, 15: 15, 16: 16, 17: 17, 18: 17, 19: 17, 20: 1, 21: 21, 22: 21, 23: 23, 24: 24, 25: 21, 26: 24, 27: 21, 28: 24, 29: 21, 30: 21, 31: 21, 32: 1, 33: 21, 34: 21, 35: 35, 36: 21, 37: 21, 38: 21, 39: 21, 40: 21, 41: 41, 42: 42, 43: 42, 44: 44, 45: 45, 46: 46, 47: 46, 48: 48, 49: 48, 50: 48, 51: 48, 52: 48, 53: 48, 54: 54, 55: 54, 56: 54, 57: 54, 58: 54, 59: 54}
+images/00024_rgb_input_test_output.ppm Area = 24
+images/00024_rgb_input_test_output.ppm Area = 110
+images/00024_rgb_input_test_output.ppm Area = 301
+images/00024_rgb_input_test_output.ppm Turn -24.343127266852193 degree and move 72.95889253545451
+images/00024_rgb_input_test_output.ppm took 810.131473 ms total time to work and actual time of 805.444527ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 2, 6: 6, 7: 4, 8: 8, 9: 9, 10: 10, 11: 10, 12: 12, 13: 12, 14: 10, 15: 15, 16: 15, 17: 15, 18: 15, 19: 19, 20: 20, 21: 21, 22: 22, 23: 23, 24: 24, 25: 25, 26: 25, 27: 27, 28: 28, 29: 28, 30: 25, 31: 28, 32: 28}
+images/00008_rgb_input_test_output2.ppm Area = 302
+images/00008_rgb_input_test_output2.ppm Area = 73
+images/00008_rgb_input_test_output2.ppm Area = 26
+images/00008_rgb_input_test_output2.ppm Area = 268
+images/00008_rgb_input_test_output2.ppm Turn 10.51856992807049 degree and move 86.78133439859057
+images/00008_rgb_input_test_output2.ppm took 737.938396 ms total time to work and actual time of 733.046252ms for processing
+{1: 1, 2: 1, 3: 1, 4: 1, 5: 5, 6: 1, 7: 1, 8: 5, 9: 5, 10: 10, 11: 1, 12: 12, 13: 10, 14: 5, 15: 1, 16: 5, 17: 17, 18: 1, 19: 5, 20: 5, 21: 1, 22: 22, 23: 12, 24: 1, 25: 1, 26: 26, 27: 27, 28: 28, 29: 29, 30: 30, 31: 31, 32: 32, 33: 33, 34: 34, 35: 35, 36: 35, 37: 35, 38: 35, 39: 35, 40: 35, 41: 41, 42: 35, 43: 43, 44: 43, 45: 41, 46: 46, 47: 46, 48: 43, 49: 46, 50: 46, 51: 46, 52: 46, 53: 46, 54: 46, 55: 55, 56: 55, 57: 55, 58: 58, 59: 59, 60: 60, 61: 61, 62: 62, 63: 63, 64: 64, 65: 65, 66: 65, 67: 65, 68: 65, 69: 65, 70: 65, 71: 65, 72: 65, 73: 65, 74: 65}
+images/00048_rgb_input_test_output.ppm Area = 434
+images/00048_rgb_input_test_output.ppm Area = 493
+images/00048_rgb_input_test_output.ppm Turn 48.01428473538731 degree and move 98.08159868191383
+images/00048_rgb_input_test_output.ppm took 845.210273 ms total time to work and actual time of 841.024281ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 4, 6: 6, 7: 7, 8: 7, 9: 7, 10: 10, 11: 11, 12: 12, 13: 10, 14: 12, 15: 15, 16: 6, 17: 17, 18: 6, 19: 17, 20: 11, 21: 17, 22: 22, 23: 17, 24: 24, 25: 24, 26: 26, 27: 26, 28: 28, 29: 28, 30: 28, 31: 28, 32: 28, 33: 33, 34: 33, 35: 35, 36: 33, 37: 37, 38: 35, 39: 33, 40: 37, 41: 35, 42: 33, 43: 37, 44: 35, 45: 33, 46: 37, 47: 33, 48: 37, 49: 33, 50: 33, 51: 51, 52: 52, 53: 33, 54: 51, 55: 51, 56: 51, 57: 57, 58: 57, 59: 57, 60: 57, 61: 57, 62: 62, 63: 62, 64: 64, 65: 64, 66: 64, 67: 64, 68: 64, 69: 69, 70: 69, 71: 69, 72: 69, 73: 69, 74: 74}
+images/00012_rgb_input_test_output1.ppm Area = 242
+images/00012_rgb_input_test_output1.ppm Area = 23
+images/00012_rgb_input_test_output1.ppm Area = 102
+images/00012_rgb_input_test_output1.ppm Area = 496
+images/00012_rgb_input_test_output1.ppm Turn 76.49031221126172 degree and move 87.89766777338293
+images/00012_rgb_input_test_output1.ppm took 759.928938 ms total time to work and actual time of 755.215781ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 3, 6: 6, 7: 7, 8: 3, 9: 9, 10: 10, 11: 11, 12: 9, 13: 9, 14: 14, 15: 15, 16: 15, 17: 17, 18: 17, 19: 15, 20: 20, 21: 20, 22: 22, 23: 23, 24: 24, 25: 25, 26: 26, 27: 25, 28: 28, 29: 29, 30: 30, 31: 31, 32: 32, 33: 30, 34: 30, 35: 30, 36: 36, 37: 37, 38: 38, 39: 37, 40: 36, 41: 37, 42: 37, 43: 43, 44: 37, 45: 37, 46: 37, 47: 47, 48: 37, 49: 37, 50: 37, 51: 37, 52: 37, 53: 53, 54: 54, 55: 55, 56: 55, 57: 55, 58: 58, 59: 58}
+images/00000_rgb_input_test_output3.ppm Area = 30
+images/00000_rgb_input_test_output3.ppm Area = 57
+images/00000_rgb_input_test_output3.ppm Area = 165
+images/00000_rgb_input_test_output3.ppm Turn 8.893598003616242 degree and move 84.51627062288065
+images/00000_rgb_input_test_output3.ppm took 765.991996 ms total time to work and actual time of 762.111658ms for processing
+{1: 1, 2: 1, 3: 3, 4: 4, 5: 3, 6: 6, 7: 3, 8: 8, 9: 9, 10: 10, 11: 9, 12: 10, 13: 10, 14: 14, 15: 14, 16: 3, 17: 17, 18: 17, 19: 3, 20: 17, 21: 21, 22: 22, 23: 22, 24: 22, 25: 22, 26: 26, 27: 22, 28: 26, 29: 22, 30: 26, 31: 22, 32: 26, 33: 22, 34: 22, 35: 22, 36: 22, 37: 37, 38: 38, 39: 39, 40: 39, 41: 39, 42: 39, 43: 39, 44: 39, 45: 39, 46: 39, 47: 39, 48: 48}
+images/00016_rgb_input_test_output1.ppm Area = 264
+images/00016_rgb_input_test_output1.ppm Area = 105
+images/00016_rgb_input_test_output1.ppm Area = 309
+images/00016_rgb_input_test_output1.ppm Area = 539
+images/00016_rgb_input_test_output1.ppm Turn 57.42088372223511 degree and move 68.3593446428504
+images/00016_rgb_input_test_output1.ppm took 676.046466 ms total time to work and actual time of 672.2151ms for processing
+{1: 1, 2: 1, 3: 3, 4: 3, 5: 1, 6: 1, 7: 3, 8: 3, 9: 3, 10: 3, 11: 3, 12: 12, 13: 13, 14: 14, 15: 3, 16: 3, 17: 17, 18: 1, 19: 3, 20: 20, 21: 13, 22: 3, 23: 3, 24: 24, 25: 25, 26: 26, 27: 17, 28: 3, 29: 29, 30: 25, 31: 25, 32: 25, 33: 17, 34: 14, 35: 3, 36: 25, 37: 25, 38: 24, 39: 39, 40: 40, 41: 41, 42: 42, 43: 25, 44: 44, 45: 25, 46: 25, 47: 25, 48: 48, 49: 49, 50: 50, 51: 51, 52: 52, 53: 53, 54: 53, 55: 55, 56: 53, 57: 57, 58: 57, 59: 59, 60: 60, 61: 57, 62: 60, 63: 63, 64: 64, 65: 65, 66: 66, 67: 67, 68: 68, 69: 69, 70: 70, 71: 71, 72: 72, 73: 73, 74: 73, 75: 75, 76: 76, 77: 76, 78: 76, 79: 76, 80: 76, 81: 81}
+images/00036_rgb_input_test_output.ppm Area = 90
+images/00036_rgb_input_test_output.ppm Area = 37
+images/00036_rgb_input_test_output.ppm Area = 201
+images/00036_rgb_input_test_output.ppm Area = 281
+images/00036_rgb_input_test_output.ppm Area = 33
+images/00036_rgb_input_test_output.ppm Turn -4.476745215541097 degree and move 140.35312607847393
+images/00036_rgb_input_test_output.ppm took 749.935561 ms total time to work and actual time of 745.491318ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 1, 7: 7, 8: 8, 9: 9, 10: 10, 11: 11, 12: 12, 13: 12, 14: 11, 15: 15, 16: 1, 17: 17, 18: 17, 19: 17, 20: 17, 21: 17, 22: 17, 23: 23, 24: 17, 25: 25, 26: 17, 27: 25, 28: 25, 29: 17, 30: 25, 31: 17, 32: 17, 33: 17, 34: 17, 35: 35, 36: 36, 37: 17, 38: 35, 39: 17, 40: 17, 41: 17, 42: 17, 43: 43, 44: 17, 45: 43, 46: 46, 47: 47, 48: 48, 49: 48, 50: 50, 51: 50, 52: 52, 53: 52, 54: 52, 55: 55, 56: 55, 57: 55, 58: 55, 59: 55, 60: 60, 61: 55, 62: 62}
+images/00004_rgb_input_test_output1.ppm Area = 113
+images/00004_rgb_input_test_output1.ppm Area = 303
+images/00004_rgb_input_test_output1.ppm Area = 56
+images/00004_rgb_input_test_output1.ppm Turn -28.965781804593615 degree and move 75.47184905645283
+images/00004_rgb_input_test_output1.ppm took 741.193464 ms total time to work and actual time of 736.500335ms for processing
+{1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 9, 10: 10, 11: 1, 12: 9, 13: 13, 14: 1, 15: 15, 16: 1, 17: 17, 18: 1, 19: 10, 20: 20, 21: 17, 22: 22, 23: 1, 24: 24, 25: 17, 26: 26, 27: 20, 28: 28, 29: 10, 30: 30, 31: 31, 32: 32, 33: 26, 34: 34, 35: 35, 36: 36, 37: 36, 38: 36, 39: 39, 40: 36, 41: 41, 42: 42, 43: 39, 44: 44, 45: 41, 46: 42, 47: 47, 48: 47, 49: 47, 50: 50, 51: 51, 52: 47, 53: 50, 54: 50, 55: 50, 56: 56, 57: 57, 58: 58, 59: 59, 60: 60, 61: 61, 62: 62, 63: 63, 64: 64, 65: 65, 66: 66, 67: 67, 68: 67, 69: 67, 70: 67}
+images/00040_rgb_input_test_output.ppm Area = 217
+images/00040_rgb_input_test_output.ppm Area = 34
+images/00040_rgb_input_test_output.ppm Area = 518
+images/00040_rgb_input_test_output.ppm Turn -58.39023503970846 degree and move 108.8806686239573
+images/00040_rgb_input_test_output.ppm took 685.038989 ms total time to work and actual time of 681.001247ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 6, 8: 8, 9: 9, 10: 10, 11: 11, 12: 12, 13: 13, 14: 14, 15: 15, 16: 15, 17: 17, 18: 17, 19: 17, 20: 20, 21: 17, 22: 22, 23: 17, 24: 22, 25: 17, 26: 22, 27: 17, 28: 17, 29: 17, 30: 17, 31: 31, 32: 32, 33: 17, 34: 31, 35: 17, 36: 17, 37: 37, 38: 17, 39: 17, 40: 17, 41: 41, 42: 42, 43: 43, 44: 43, 45: 45, 46: 45, 47: 45, 48: 48, 49: 48, 50: 48, 51: 48, 52: 52, 53: 53}
+images/00000_rgb_input_test_output1.ppm Area = 50
+images/00000_rgb_input_test_output1.ppm Area = 114
+images/00000_rgb_input_test_output1.ppm Area = 304
+images/00000_rgb_input_test_output1.ppm Area = 52
+images/00000_rgb_input_test_output1.ppm Turn -28.913464423071417 degree and move 75.35250493513803
+images/00000_rgb_input_test_output1.ppm took 687.150043 ms total time to work and actual time of 683.286035ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 6, 8: 6, 9: 9, 10: 10, 11: 10, 12: 10, 13: 10, 14: 10, 15: 10, 16: 16, 17: 16, 18: 18, 19: 19, 20: 16, 21: 19, 22: 16, 23: 19, 24: 16, 25: 25, 26: 1, 27: 25, 28: 28, 29: 25, 30: 25, 31: 31, 32: 25, 33: 33, 34: 25, 35: 33, 36: 25, 37: 37, 38: 25, 39: 39, 40: 40, 41: 39, 42: 42, 43: 42, 44: 44, 45: 44, 46: 46, 47: 46, 48: 48, 49: 48, 50: 48, 51: 51, 52: 51, 53: 51, 54: 51, 55: 51}
+images/00004_rgb_input_test_output.ppm Area = 56
+images/00004_rgb_input_test_output.ppm Area = 116
+images/00004_rgb_input_test_output.ppm Area = 302
+images/00004_rgb_input_test_output.ppm Turn -24.36772984155567 degree and move 72.91776189653656
+images/00004_rgb_input_test_output.ppm took 642.368834 ms total time to work and actual time of 637.466918ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, 10: 8, 11: 8, 12: 12, 13: 13, 14: 1, 15: 13, 16: 1, 17: 17, 18: 17, 19: 17, 20: 17, 21: 1, 22: 22, 23: 22, 24: 24, 25: 25, 26: 26, 27: 25, 28: 26, 29: 25, 30: 26, 31: 26, 32: 26, 33: 33, 34: 1, 35: 26, 36: 33, 37: 26, 38: 38, 39: 26, 40: 26, 41: 41, 42: 26, 43: 41, 44: 26, 45: 26, 46: 46, 47: 47, 48: 48, 49: 48, 50: 48, 51: 51, 52: 51, 53: 53, 54: 54, 55: 54, 56: 54, 57: 54, 58: 54, 59: 54, 60: 60, 61: 60, 62: 60, 63: 60, 64: 60}
+images/00008_rgb_input_test_output.ppm Area = 111
+images/00008_rgb_input_test_output.ppm Area = 308
+images/00008_rgb_input_test_output.ppm Turn -24.252204958435854 degree and move 72.82170006255004
+images/00008_rgb_input_test_output.ppm took 631.835415 ms total time to work and actual time of 628.130706ms for processing
+{1: 1, 2: 1, 3: 1, 4: 1, 5: 5, 6: 5, 7: 5, 8: 5, 9: 5, 10: 5, 11: 5, 12: 12, 13: 13, 14: 13, 15: 1, 16: 16, 17: 17, 18: 5, 19: 19, 20: 5, 21: 17, 22: 1, 23: 5, 24: 1, 25: 19, 26: 1, 27: 5, 28: 19, 29: 5, 30: 1, 31: 1, 32: 32, 33: 1, 34: 5, 35: 1, 36: 1, 37: 37, 38: 38, 39: 39, 40: 19, 41: 5, 42: 1, 43: 1, 44: 44, 45: 45, 46: 44, 47: 47, 48: 48, 49: 49, 50: 50, 51: 50, 52: 52, 53: 52, 54: 54, 55: 52, 56: 56, 57: 54, 58: 58, 59: 56, 60: 54, 61: 56, 62: 62, 63: 63, 64: 64, 65: 63, 66: 66, 67: 67, 68: 68, 69: 67, 70: 68, 71: 71, 72: 68, 73: 73, 74: 68, 75: 75, 76: 75, 77: 75, 78: 75, 79: 75, 80: 75}
+images/00032_rgb_input_test_output.ppm Area = 266
+images/00032_rgb_input_test_output.ppm Area = 66
+images/00032_rgb_input_test_output.ppm Area = 46
+images/00032_rgb_input_test_output.ppm Area = 369
+images/00032_rgb_input_test_output.ppm Turn -26.321662765848995 degree and move 77.03246069028303
+images/00032_rgb_input_test_output.ppm took 586.453325 ms total time to work and actual time of 582.348563ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, 10: 9, 11: 9, 12: 9, 13: 13, 14: 14, 15: 14, 16: 14, 17: 14, 18: 14, 19: 19, 20: 19, 21: 21, 22: 19, 23: 23, 24: 21, 25: 23, 26: 23, 27: 21, 28: 28, 29: 23, 30: 21, 31: 21, 32: 32, 33: 33, 34: 32, 35: 32, 36: 36, 37: 23, 38: 32, 39: 32, 40: 32, 41: 32, 42: 32, 43: 32, 44: 32, 45: 45, 46: 45, 47: 47, 48: 47, 49: 49, 50: 49, 51: 49, 52: 49, 53: 49, 54: 54, 55: 55, 56: 55, 57: 55, 58: 55, 59: 55, 60: 55, 61: 55}
+images/00020_rgb_input_test_output.ppm Area = 61
+images/00020_rgb_input_test_output.ppm Area = 120
+images/00020_rgb_input_test_output.ppm Area = 304
+images/00020_rgb_input_test_output.ppm Turn -24.34108993669249 degree and move 72.9314746868593
+images/00020_rgb_input_test_output.ppm took 592.927495 ms total time to work and actual time of 586.98117ms for processing
+{1: 1, 2: 2, 3: 1, 4: 2, 5: 2, 6: 2, 7: 1, 8: 8, 9: 1, 10: 2, 11: 8, 12: 1, 13: 1, 14: 2, 15: 15, 16: 16, 17: 2, 18: 18, 19: 19, 20: 20, 21: 21, 22: 22, 23: 22, 24: 24, 25: 25, 26: 25, 27: 27, 28: 28, 29: 25, 30: 27, 31: 31, 32: 32, 33: 32, 34: 27, 35: 31, 36: 32, 37: 31, 38: 31, 39: 39, 40: 39, 41: 31, 42: 42, 43: 39, 44: 42, 45: 42, 46: 42, 47: 47, 48: 47, 49: 49, 50: 50, 51: 51, 52: 52, 53: 51, 54: 54, 55: 54, 56: 54, 57: 54, 58: 54, 59: 54, 60: 54, 61: 54, 62: 54, 63: 54, 64: 54}
+images/00052_rgb_input_test_output.ppm Area = 536
+images/00052_rgb_input_test_output.ppm Turn 33.48318025216118 degree and move 70.21395872616783
+images/00052_rgb_input_test_output.ppm took 639.414911 ms total time to work and actual time of 635.234665ms for processing
+{1: 1, 2: 1, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, 10: 10, 11: 10, 12: 10, 13: 13, 14: 14, 15: 15, 16: 15, 17: 15, 18: 18, 19: 15, 20: 18, 21: 21, 22: 22, 23: 23, 24: 24, 25: 23, 26: 23, 27: 24, 28: 23, 29: 24, 30: 1, 31: 24, 32: 24, 33: 24, 34: 24, 35: 35, 36: 36, 37: 24, 38: 38, 39: 24, 40: 24, 41: 24, 42: 24, 43: 43, 44: 24, 45: 24, 46: 46, 47: 46, 48: 48, 49: 48, 50: 50, 51: 50, 52: 52, 53: 53, 54: 53, 55: 53, 56: 53, 57: 57, 58: 53, 59: 53}
+images/00016_rgb_input_test_output.ppm Area = 114
+images/00016_rgb_input_test_output.ppm Area = 306
+images/00016_rgb_input_test_output.ppm Turn -24.282710846205603 degree and move 72.84229540589725
+images/00016_rgb_input_test_output.ppm took 649.687056 ms total time to work and actual time of 646.314943ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 1, 6: 6, 7: 7, 8: 8, 9: 9, 10: 10, 11: 2, 12: 1, 13: 13, 14: 14, 15: 14, 16: 14, 17: 14, 18: 18, 19: 19, 20: 20, 21: 18, 22: 20, 23: 18, 24: 20, 25: 25, 26: 1, 27: 25, 28: 25, 29: 29, 30: 30, 31: 25, 32: 25, 33: 25, 34: 25, 35: 25, 36: 25, 37: 37, 38: 25, 39: 37, 40: 40, 41: 40, 42: 42, 43: 43, 44: 43, 45: 45, 46: 45, 47: 45, 48: 48, 49: 48, 50: 48, 51: 48, 52: 48, 53: 48, 54: 48, 55: 55}
+images/00008_rgb_input_test_output1.ppm Area = 114
+images/00008_rgb_input_test_output1.ppm Area = 306
+images/00008_rgb_input_test_output1.ppm Area = 56
+images/00008_rgb_input_test_output1.ppm Turn -28.74810131291619 degree and move 75.2329714952161
+images/00008_rgb_input_test_output1.ppm took 684.52811 ms total time to work and actual time of 680.855564ms for processing
+{1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, 10: 10, 11: 11, 12: 11, 13: 11, 14: 14, 15: 14, 16: 16, 17: 17, 18: 17, 19: 17, 20: 20, 21: 17, 22: 1, 23: 20, 24: 20, 25: 20, 26: 26, 27: 20, 28: 20, 29: 29, 30: 17, 31: 1, 32: 20, 33: 33, 34: 20, 35: 33, 36: 20, 37: 20, 38: 38, 39: 39, 40: 40, 41: 40, 42: 40, 43: 43, 44: 43, 45: 43, 46: 43, 47: 43, 48: 48, 49: 48, 50: 48, 51: 48, 52: 48, 53: 53, 54: 48}
+images/00028_rgb_input_test_output.ppm Area = 115
+images/00028_rgb_input_test_output.ppm Area = 300
+images/00028_rgb_input_test_output.ppm Turn -24.421634480448237 degree and move 72.93833011524188
+images/00028_rgb_input_test_output.ppm took 665.787765 ms total time to work and actual time of 661.569288ms for processing
